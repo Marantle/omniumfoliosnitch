@@ -504,110 +504,110 @@
       {
         "name": "Holymeli",
         "server": "Darkspear",
-        "reports": 36,
-        "pulls": 971
+        "reports": 40,
+        "pulls": 1063
       },
       {
         "name": "Eemil",
         "server": "Darkspear",
-        "reports": 35,
-        "pulls": 939
+        "reports": 39,
+        "pulls": 1031
       },
       {
         "name": "Geesus",
         "server": "Darkspear",
-        "reports": 35,
-        "pulls": 927
+        "reports": 39,
+        "pulls": 1019
       },
       {
         "name": "Xofe",
         "server": "TwistingNether",
-        "reports": 36,
-        "pulls": 925
+        "reports": 40,
+        "pulls": 1017
       },
       {
         "name": "Ryppynen",
         "server": "TwistingNether",
-        "reports": 36,
-        "pulls": 919
-      },
-      {
-        "name": "Sunrismage",
-        "server": "Darkspear",
-        "reports": 36,
-        "pulls": 889
+        "reports": 40,
+        "pulls": 1011
       },
       {
         "name": "Siipivihta",
         "server": "Aszune",
-        "reports": 34,
-        "pulls": 873
+        "reports": 38,
+        "pulls": 965
       },
       {
         "name": "Wastedub",
         "server": "Stormreaver",
-        "reports": 33,
-        "pulls": 863
+        "reports": 37,
+        "pulls": 955
+      },
+      {
+        "name": "Sunrismage",
+        "server": "Darkspear",
+        "reports": 39,
+        "pulls": 953
       },
       {
         "name": "Daeen",
         "server": "Silvermoon",
-        "reports": 29,
-        "pulls": 847
+        "reports": 33,
+        "pulls": 939
       },
       {
         "name": "Xiphop",
         "server": "Darkspear",
-        "reports": 32,
-        "pulls": 843
+        "reports": 36,
+        "pulls": 935
       },
       {
         "name": "Petge",
         "server": "Silvermoon",
-        "reports": 31,
-        "pulls": 832
-      },
-      {
-        "name": "Arjyna",
-        "server": "Darkspear",
-        "reports": 31,
-        "pulls": 832
+        "reports": 35,
+        "pulls": 924
       },
       {
         "name": "Miwbu",
         "server": "Darkspear",
-        "reports": 28,
-        "pulls": 810
+        "reports": 32,
+        "pulls": 902
       },
       {
         "name": "Kenkäteline",
         "server": "TwistingNether",
-        "reports": 30,
-        "pulls": 801
+        "reports": 33,
+        "pulls": 865
+      },
+      {
+        "name": "Arjyna",
+        "server": "Darkspear",
+        "reports": 32,
+        "pulls": 860
       },
       {
         "name": "Lusianna",
         "server": "Darkspear",
-        "reports": 28,
-        "pulls": 755
+        "reports": 32,
+        "pulls": 847
       },
       {
         "name": "Pirkkapeikko",
         "server": "TwistingNether",
-        "reports": 29,
-        "pulls": 754
+        "reports": 33,
+        "pulls": 846
       },
       {
         "name": "Lunastaja",
         "server": "Draenor",
-        "reports": 25,
-        "pulls": 711
+        "reports": 29,
+        "pulls": 803
       },
       {
         "name": "Gaarnadin",
         "server": "Stormreaver",
-        "reports": 22,
-        "pulls": 657
+        "reports": 26,
+        "pulls": 749
       },
       {
         "name": "Escudo",
@@ -646,6 +646,12 @@
         "pulls": 336
       },
       {
+        "name": "Pauke",
+        "server": "TwistingNether",
+        "reports": 13,
+        "pulls": 331
+      },
+      {
         "name": "Gaarnademoni",
         "server": "TwistingNether",
         "reports": 14,
@@ -658,10 +664,10 @@
         "pulls": 275
       },
       {
-        "name": "Pauke",
-        "server": "TwistingNether",
-        "reports": 9,
-        "pulls": 239
+        "name": "Shynita",
+        "server": "Darkspear",
+        "reports": 6,
+        "pulls": 135
       },
       {
         "name": "Billybomba",
@@ -676,10 +682,10 @@
         "pulls": 80
       },
       {
-        "name": "Shynita",
+        "name": "Sunrisdk",
         "server": "Darkspear",
         "reports": 3,
-        "pulls": 71
+        "pulls": 48
       }
     ]
   },
@@ -858,98 +864,110 @@
       {
         "name": "Grimi",
         "server": "Vashj",
-        "reports": 48,
-        "pulls": 983
+        "reports": 51,
+        "pulls": 1040
       },
       {
         "name": "Vilberoo",
         "server": "Stormscale",
-        "reports": 48,
-        "pulls": 983
+        "reports": 51,
+        "pulls": 1040
       },
       {
         "name": "Ducklord",
         "server": "Stormreaver",
-        "reports": 48,
-        "pulls": 982
+        "reports": 51,
+        "pulls": 1039
       },
       {
         "name": "Arogael",
         "server": "Silvermoon",
-        "reports": 48,
-        "pulls": 982
+        "reports": 51,
+        "pulls": 1039
       },
       {
         "name": "Xor",
         "server": "Ravenholdt",
-        "reports": 46,
-        "pulls": 962
+        "reports": 49,
+        "pulls": 1019
       },
       {
         "name": "Tuhero",
         "server": "Kazzak",
-        "reports": 44,
-        "pulls": 957
+        "reports": 47,
+        "pulls": 1014
       },
       {
         "name": "Jyrkkäjyri",
         "server": "Stormreaver",
-        "reports": 46,
-        "pulls": 947
+        "reports": 49,
+        "pulls": 1004
       },
       {
         "name": "Tinzza",
         "server": "Stormreaver",
-        "reports": 48,
-        "pulls": 929
-      },
-      {
-        "name": "Feraimm",
-        "server": "TarrenMill",
-        "reports": 45,
-        "pulls": 925
+        "reports": 51,
+        "pulls": 986
       },
       {
         "name": "Achelous",
         "server": "Stormreaver",
-        "reports": 47,
-        "pulls": 909
+        "reports": 50,
+        "pulls": 966
       },
       {
         "name": "Feoni",
         "server": "Stormreaver",
-        "reports": 43,
-        "pulls": 897
+        "reports": 46,
+        "pulls": 954
+      },
+      {
+        "name": "Feraimm",
+        "server": "TarrenMill",
+        "reports": 46,
+        "pulls": 942
       },
       {
         "name": "Kreiví",
         "server": "Stormreaver",
-        "reports": 44,
-        "pulls": 838
+        "reports": 47,
+        "pulls": 895
       },
       {
         "name": "Shockky",
         "server": "Stormreaver",
-        "reports": 44,
-        "pulls": 834
-      },
-      {
-        "name": "Kaappibot",
-        "server": "Stormreaver",
-        "reports": 45,
-        "pulls": 818
+        "reports": 46,
+        "pulls": 874
       },
       {
         "name": "Nopsu",
         "server": "Stormreaver",
-        "reports": 41,
-        "pulls": 780
+        "reports": 44,
+        "pulls": 837
+      },
+      {
+        "name": "Kaappibot",
+        "server": "Stormreaver",
+        "reports": 46,
+        "pulls": 835
+      },
+      {
+        "name": "Dwng",
+        "server": "Stormreaver",
+        "reports": 40,
+        "pulls": 800
       },
       {
         "name": "Konudh",
         "server": "Stormreaver",
-        "reports": 41,
-        "pulls": 756
+        "reports": 44,
+        "pulls": 787
+      },
+      {
+        "name": "Morkkâ",
+        "server": "DefiasBrotherhood",
+        "reports": 44,
+        "pulls": 779
       },
       {
         "name": "Pétrí",
@@ -958,40 +976,28 @@
         "pulls": 747
       },
       {
-        "name": "Dwng",
-        "server": "Stormreaver",
-        "reports": 37,
-        "pulls": 743
-      },
-      {
-        "name": "Morkkâ",
-        "server": "DefiasBrotherhood",
-        "reports": 41,
-        "pulls": 722
+        "name": "Np",
+        "server": "Spinebreaker",
+        "reports": 35,
+        "pulls": 676
       },
       {
         "name": "Chilidippi",
         "server": "Stormreaver",
-        "reports": 35,
-        "pulls": 632
-      },
-      {
-        "name": "Np",
-        "server": "Spinebreaker",
-        "reports": 32,
-        "pulls": 619
+        "reports": 37,
+        "pulls": 658
       },
       {
         "name": "Wanhamestari",
         "server": "Stormreaver",
-        "reports": 29,
-        "pulls": 545
+        "reports": 32,
+        "pulls": 602
       },
       {
         "name": "Hirvihotline",
         "server": "Stormreaver",
-        "reports": 23,
-        "pulls": 363
+        "reports": 26,
+        "pulls": 420
       },
       {
         "name": "Tarmoeskimo",
@@ -1000,16 +1006,16 @@
         "pulls": 304
       },
       {
+        "name": "Kikkei",
+        "server": "Ravencrest",
+        "reports": 23,
+        "pulls": 300
+      },
+      {
         "name": "Flînk",
         "server": "Stormreaver",
         "reports": 19,
         "pulls": 294
-      },
-      {
-        "name": "Kikkei",
-        "server": "Ravencrest",
-        "reports": 21,
-        "pulls": 260
       }
     ]
   },
@@ -1020,80 +1026,80 @@
       {
         "name": "Vesakeskinen",
         "server": "TarrenMill",
-        "reports": 21,
-        "pulls": 645
+        "reports": 22,
+        "pulls": 683
       },
       {
         "name": "Druidpollo",
         "server": "Stormreaver",
-        "reports": 21,
-        "pulls": 645
+        "reports": 22,
+        "pulls": 683
       },
       {
         "name": "Uroskarhu",
         "server": "Stormreaver",
-        "reports": 21,
-        "pulls": 645
+        "reports": 22,
+        "pulls": 683
       },
       {
         "name": "Warlockdrale",
         "server": "Stormreaver",
-        "reports": 21,
-        "pulls": 645
+        "reports": 22,
+        "pulls": 683
       },
       {
         "name": "Devict",
         "server": "Stormreaver",
-        "reports": 21,
-        "pulls": 644
+        "reports": 22,
+        "pulls": 682
       },
       {
         "name": "Kazing",
         "server": "Outland",
-        "reports": 21,
-        "pulls": 644
+        "reports": 22,
+        "pulls": 682
       },
       {
         "name": "Kartsa",
         "server": "Stormreaver",
-        "reports": 21,
-        "pulls": 639
+        "reports": 22,
+        "pulls": 677
       },
       {
         "name": "Rupsudk",
         "server": "TwistingNether",
-        "reports": 21,
-        "pulls": 631
+        "reports": 22,
+        "pulls": 669
       },
       {
         "name": "Paljup",
         "server": "Stormreaver",
-        "reports": 20,
-        "pulls": 612
+        "reports": 21,
+        "pulls": 650
       },
       {
         "name": "Maseradh",
         "server": "TarrenMill",
-        "reports": 20,
-        "pulls": 602
+        "reports": 21,
+        "pulls": 640
       },
       {
         "name": "Knom",
         "server": "Stormreaver",
-        "reports": 19,
-        "pulls": 597
+        "reports": 20,
+        "pulls": 635
+      },
+      {
+        "name": "Roihu",
+        "server": "Stormreaver",
+        "reports": 21,
+        "pulls": 614
       },
       {
         "name": "Totemikuutti",
         "server": "Frostmane",
         "reports": 19,
         "pulls": 588
-      },
-      {
-        "name": "Roihu",
-        "server": "Stormreaver",
-        "reports": 20,
-        "pulls": 576
       },
       {
         "name": "Amiolie",
@@ -1104,56 +1110,56 @@
       {
         "name": "Mygilock",
         "server": "TarrenMill",
-        "reports": 16,
-        "pulls": 520
+        "reports": 17,
+        "pulls": 558
       },
       {
         "name": "Élo",
         "server": "TwistingNether",
-        "reports": 16,
-        "pulls": 499
+        "reports": 17,
+        "pulls": 537
       },
       {
         "name": "Píuz",
         "server": "Stormreaver",
-        "reports": 15,
-        "pulls": 495
+        "reports": 16,
+        "pulls": 533
       },
       {
         "name": "Latexion",
         "server": "TwistingNether",
-        "reports": 15,
-        "pulls": 489
+        "reports": 16,
+        "pulls": 527
       },
       {
         "name": "Depemake",
         "server": "Stormreaver",
-        "reports": 12,
-        "pulls": 385
+        "reports": 13,
+        "pulls": 423
       },
       {
         "name": "Ojentaja",
         "server": "Stormreaver",
-        "reports": 14,
-        "pulls": 381
+        "reports": 15,
+        "pulls": 419
       },
       {
         "name": "Ráfféll",
         "server": "Stormreaver",
+        "reports": 11,
+        "pulls": 356
+      },
+      {
+        "name": "Lihasanni",
+        "server": "Stormreaver",
         "reports": 10,
-        "pulls": 318
+        "pulls": 267
       },
       {
         "name": "Ladamage",
         "server": "TarrenMill",
         "reports": 9,
         "pulls": 241
-      },
-      {
-        "name": "Lihasanni",
-        "server": "Stormreaver",
-        "reports": 9,
-        "pulls": 229
       },
       {
         "name": "Holylate",
@@ -1194,59 +1200,77 @@
       {
         "name": "Niato",
         "server": "Silvermoon",
-        "reports": 28,
-        "pulls": 751
+        "reports": 29,
+        "pulls": 793
       },
       {
         "name": "Metsämunkki",
         "server": "ArgentDawn",
-        "reports": 28,
-        "pulls": 750
+        "reports": 29,
+        "pulls": 792
       },
       {
         "name": "Syrele",
         "server": "Silvermoon",
-        "reports": 27,
-        "pulls": 748
+        "reports": 28,
+        "pulls": 790
       },
       {
         "name": "Kokó",
         "server": "ArgentDawn",
-        "reports": 27,
-        "pulls": 747
+        "reports": 28,
+        "pulls": 789
       },
       {
         "name": "Seitab",
         "server": "TarrenMill",
-        "reports": 25,
-        "pulls": 731
+        "reports": 26,
+        "pulls": 773
       },
       {
         "name": "Kierous",
         "server": "Outland",
-        "reports": 26,
-        "pulls": 730
+        "reports": 27,
+        "pulls": 772
       },
       {
         "name": "Kuolevi",
         "server": "ArgentDawn",
-        "reports": 27,
-        "pulls": 712
+        "reports": 28,
+        "pulls": 754
       },
       {
         "name": "Darkscále",
         "server": "Silvermoon",
-        "reports": 26,
-        "pulls": 710
+        "reports": 27,
+        "pulls": 752
       },
       {
         "name": "Adestéll",
         "server": "Silvermoon",
-        "reports": 25,
-        "pulls": 707
+        "reports": 26,
+        "pulls": 749
       },
       {
         "name": "Nírrí",
+        "server": "ArgentDawn",
+        "reports": 27,
+        "pulls": 728
+      },
+      {
+        "name": "Frozeedk",
+        "server": "Ravencrest",
+        "reports": 27,
+        "pulls": 717
+      },
+      {
+        "name": "Nikzu",
+        "server": "Ragnaros",
+        "reports": 24,
+        "pulls": 691
+      },
+      {
+        "name": "Shalarius",
         "server": "ArgentDawn",
         "reports": 26,
         "pulls": 686
@@ -1258,28 +1282,16 @@
         "pulls": 683
       },
       {
-        "name": "Frozeedk",
-        "server": "Ravencrest",
-        "reports": 26,
-        "pulls": 675
-      },
-      {
-        "name": "Nikzu",
-        "server": "Ragnaros",
-        "reports": 23,
-        "pulls": 649
-      },
-      {
-        "name": "Shalarius",
-        "server": "ArgentDawn",
-        "reports": 25,
-        "pulls": 644
-      },
-      {
         "name": "Atomí",
         "server": "Stormreaver",
-        "reports": 20,
-        "pulls": 640
+        "reports": 21,
+        "pulls": 682
+      },
+      {
+        "name": "Highgrave",
+        "server": "ArgentDawn",
+        "reports": 23,
+        "pulls": 675
       },
       {
         "name": "Knz",
@@ -1288,28 +1300,22 @@
         "pulls": 639
       },
       {
-        "name": "Highgrave",
-        "server": "ArgentDawn",
-        "reports": 22,
-        "pulls": 633
-      },
-      {
         "name": "Tassutan",
         "server": "Stormreaver",
-        "reports": 19,
-        "pulls": 506
+        "reports": 20,
+        "pulls": 548
+      },
+      {
+        "name": "Juzustab",
+        "server": "TarrenMill",
+        "reports": 15,
+        "pulls": 484
       },
       {
         "name": "Temepriest",
         "server": "ArgentDawn",
         "reports": 16,
         "pulls": 463
-      },
-      {
-        "name": "Juzustab",
-        "server": "TarrenMill",
-        "reports": 14,
-        "pulls": 442
       },
       {
         "name": "Kikka",
@@ -1456,6 +1462,12 @@
         "pulls": 333
       },
       {
+        "name": "Mcswagging",
+        "server": "Draenor",
+        "reports": 17,
+        "pulls": 318
+      },
+      {
         "name": "Tson",
         "server": "Stormreaver",
         "reports": 17,
@@ -1466,12 +1478,6 @@
         "server": "Stormreaver",
         "reports": 15,
         "pulls": 314
-      },
-      {
-        "name": "Mcswagging",
-        "server": "Draenor",
-        "reports": 16,
-        "pulls": 313
       },
       {
         "name": "Lavoker",
@@ -1500,8 +1506,14 @@
       {
         "name": "Myliltumor",
         "server": "Stormreaver",
-        "reports": 10,
-        "pulls": 46
+        "reports": 11,
+        "pulls": 50
+      },
+      {
+        "name": "Hopeanuoli",
+        "server": "Silvermoon",
+        "reports": 4,
+        "pulls": 42
       }
     ]
   },
@@ -1512,116 +1524,116 @@
       {
         "name": "Czarr",
         "server": "Ravencrest",
-        "reports": 39,
-        "pulls": 947
+        "reports": 42,
+        "pulls": 1004
       },
       {
         "name": "Terrilock",
         "server": "Ravencrest",
-        "reports": 39,
-        "pulls": 941
+        "reports": 42,
+        "pulls": 998
       },
       {
         "name": "Caerá",
         "server": "Draenor",
-        "reports": 38,
-        "pulls": 937
+        "reports": 41,
+        "pulls": 994
       },
       {
         "name": "Jethiss",
         "server": "Ravencrest",
-        "reports": 39,
-        "pulls": 934
+        "reports": 42,
+        "pulls": 991
       },
       {
         "name": "Adynia",
         "server": "Ravencrest",
-        "reports": 39,
-        "pulls": 930
+        "reports": 40,
+        "pulls": 950
       },
       {
         "name": "Ciri",
         "server": "Vek'nilash",
-        "reports": 39,
-        "pulls": 906
+        "reports": 41,
+        "pulls": 949
       },
       {
         "name": "Palinmk",
         "server": "Ravencrest",
-        "reports": 37,
-        "pulls": 882
+        "reports": 40,
+        "pulls": 939
       },
       {
         "name": "Qane",
         "server": "Ravencrest",
-        "reports": 38,
-        "pulls": 880
+        "reports": 41,
+        "pulls": 937
       },
       {
         "name": "Jazminè",
         "server": "Draenor",
-        "reports": 35,
-        "pulls": 852
+        "reports": 37,
+        "pulls": 888
       },
       {
         "name": "Squidd",
         "server": "Ravencrest",
-        "reports": 35,
-        "pulls": 811
+        "reports": 38,
+        "pulls": 868
       },
       {
         "name": "Sarnia",
         "server": "Ravencrest",
-        "reports": 33,
-        "pulls": 808
+        "reports": 36,
+        "pulls": 865
       },
       {
         "name": "Msse",
         "server": "Ravencrest",
-        "reports": 36,
-        "pulls": 806
-      },
-      {
-        "name": "Satanos",
-        "server": "Ravencrest",
-        "reports": 35,
-        "pulls": 768
+        "reports": 37,
+        "pulls": 827
       },
       {
         "name": "Tofii",
         "server": "Ravencrest",
-        "reports": 35,
-        "pulls": 752
+        "reports": 38,
+        "pulls": 809
       },
       {
-        "name": "Belkki",
+        "name": "Satanos",
         "server": "Ravencrest",
-        "reports": 31,
-        "pulls": 726
+        "reports": 37,
+        "pulls": 803
       },
       {
         "name": "Vanthael",
         "server": "ChamberofAspects",
-        "reports": 31,
-        "pulls": 710
+        "reports": 34,
+        "pulls": 767
       },
       {
         "name": "Pöllötin",
         "server": "Ravencrest",
-        "reports": 33,
-        "pulls": 696
+        "reports": 36,
+        "pulls": 753
+      },
+      {
+        "name": "Belkki",
+        "server": "Ravencrest",
+        "reports": 32,
+        "pulls": 740
       },
       {
         "name": "Hutao",
         "server": "Balnazzar",
-        "reports": 28,
-        "pulls": 685
+        "reports": 31,
+        "pulls": 737
       },
       {
         "name": "Aimisan",
         "server": "Ravencrest",
-        "reports": 31,
-        "pulls": 662
+        "reports": 33,
+        "pulls": 705
       },
       {
         "name": "Koreanstyle",
@@ -1632,14 +1644,14 @@
       {
         "name": "Kadumi",
         "server": "Ravencrest",
-        "reports": 25,
-        "pulls": 507
+        "reports": 27,
+        "pulls": 541
       },
       {
         "name": "Idranus",
         "server": "BurningSteppes",
-        "reports": 23,
-        "pulls": 491
+        "reports": 24,
+        "pulls": 505
       },
       {
         "name": "Matte",
@@ -1656,20 +1668,26 @@
       {
         "name": "Necrïd",
         "server": "Ravencrest",
-        "reports": 14,
-        "pulls": 228
-      },
-      {
-        "name": "Sleeplock",
-        "server": "Ravencrest",
-        "reports": 11,
-        "pulls": 198
+        "reports": 17,
+        "pulls": 285
       },
       {
         "name": "Mattetotem",
         "server": "Stormscale",
-        "reports": 6,
-        "pulls": 165
+        "reports": 9,
+        "pulls": 222
+      },
+      {
+        "name": "Sleeplock",
+        "server": "Ravencrest",
+        "reports": 12,
+        "pulls": 200
+      },
+      {
+        "name": "Überner",
+        "server": "Ravencrest",
+        "reports": 17,
+        "pulls": 175
       },
       {
         "name": "Miyamoto",
@@ -1682,12 +1700,6 @@
         "server": "Ravencrest",
         "reports": 8,
         "pulls": 128
-      },
-      {
-        "name": "Überner",
-        "server": "Ravencrest",
-        "reports": 14,
-        "pulls": 118
       },
       {
         "name": "Biccoló",
@@ -1710,32 +1722,38 @@
       {
         "name": "Kermisggs",
         "server": "Stormreaver",
-        "reports": 26,
-        "pulls": 679
+        "reports": 28,
+        "pulls": 691
       },
       {
         "name": "Voltti",
         "server": "Silvermoon",
-        "reports": 26,
-        "pulls": 679
+        "reports": 28,
+        "pulls": 691
       },
       {
         "name": "Meijeri",
         "server": "Stormreaver",
-        "reports": 26,
-        "pulls": 679
+        "reports": 28,
+        "pulls": 691
       },
       {
         "name": "Mallu",
         "server": "Stormreaver",
-        "reports": 26,
-        "pulls": 674
+        "reports": 28,
+        "pulls": 686
       },
       {
         "name": "Kädetön",
         "server": "Stormreaver",
-        "reports": 25,
-        "pulls": 668
+        "reports": 26,
+        "pulls": 671
+      },
+      {
+        "name": "Rottavaari",
+        "server": "Stormreaver",
+        "reports": 28,
+        "pulls": 651
       },
       {
         "name": "Dunkkis",
@@ -1744,52 +1762,46 @@
         "pulls": 646
       },
       {
-        "name": "Rottavaari",
-        "server": "Stormreaver",
-        "reports": 26,
-        "pulls": 639
-      },
-      {
         "name": "Hutchika",
         "server": "Stormreaver",
-        "reports": 26,
-        "pulls": 632
+        "reports": 28,
+        "pulls": 644
       },
       {
         "name": "Frozenchoul",
         "server": "Stormreaver",
-        "reports": 26,
-        "pulls": 632
+        "reports": 28,
+        "pulls": 644
       },
       {
         "name": "Lavabörstä",
         "server": "Stormreaver",
-        "reports": 25,
-        "pulls": 622
+        "reports": 27,
+        "pulls": 634
       },
       {
         "name": "Elthia",
         "server": "Stormreaver",
-        "reports": 25,
-        "pulls": 618
+        "reports": 27,
+        "pulls": 630
       },
       {
         "name": "Arkkupiispa",
         "server": "Stormreaver",
-        "reports": 25,
-        "pulls": 610
+        "reports": 27,
+        "pulls": 622
       },
       {
         "name": "Budgetretail",
         "server": "Stormreaver",
-        "reports": 21,
-        "pulls": 606
+        "reports": 22,
+        "pulls": 615
       },
       {
         "name": "Ralphieq",
         "server": "Stormreaver",
-        "reports": 24,
-        "pulls": 589
+        "reports": 26,
+        "pulls": 601
       },
       {
         "name": "Seniz",
@@ -1806,26 +1818,26 @@
       {
         "name": "Tuhka",
         "server": "DefiasBrotherhood",
-        "reports": 23,
-        "pulls": 494
+        "reports": 25,
+        "pulls": 506
       },
       {
         "name": "Kaidron",
         "server": "Vashj",
-        "reports": 20,
-        "pulls": 475
+        "reports": 22,
+        "pulls": 487
       },
       {
         "name": "Summerfrost",
         "server": "Stormreaver",
-        "reports": 20,
-        "pulls": 429
+        "reports": 22,
+        "pulls": 441
       },
       {
         "name": "Ulos",
         "server": "Stormreaver",
-        "reports": 18,
-        "pulls": 407
+        "reports": 20,
+        "pulls": 419
       },
       {
         "name": "Pepezulu",
@@ -1836,8 +1848,8 @@
       {
         "name": "Olba",
         "server": "Stormreaver",
-        "reports": 16,
-        "pulls": 359
+        "reports": 18,
+        "pulls": 371
       },
       {
         "name": "Summerpurple",
@@ -2052,8 +2064,8 @@
       {
         "name": "Wrayenne",
         "server": "Stormreaver",
-        "reports": 41,
-        "pulls": 1109
+        "reports": 42,
+        "pulls": 1113
       },
       {
         "name": "Okmonk",
@@ -2878,16 +2890,16 @@
         "pulls": 291
       },
       {
+        "name": "Tukiainen",
+        "server": "Bloodfeather",
+        "reports": 16,
+        "pulls": 247
+      },
+      {
         "name": "Evenia",
         "server": "Bloodfeather",
         "reports": 14,
         "pulls": 226
-      },
-      {
-        "name": "Tukiainen",
-        "server": "Bloodfeather",
-        "reports": 15,
-        "pulls": 219
       },
       {
         "name": "Salaatti",
@@ -3248,6 +3260,12 @@
         "server": "Draenor",
         "reports": 3,
         "pulls": 79
+      },
+      {
+        "name": "Frements",
+        "server": "Stormreaver",
+        "reports": 3,
+        "pulls": 72
       },
       {
         "name": "Relthan",
@@ -3616,16 +3634,16 @@
         "pulls": 216
       },
       {
+        "name": "Shadowerl",
+        "server": "Ravencrest",
+        "reports": 10,
+        "pulls": 206
+      },
+      {
         "name": "Homometsuri",
         "server": "Outland",
         "reports": 8,
         "pulls": 188
-      },
-      {
-        "name": "Shadowerl",
-        "server": "Ravencrest",
-        "reports": 9,
-        "pulls": 187
       },
       {
         "name": "Ánzii",
@@ -3732,20 +3750,20 @@
       {
         "name": "Tsonge",
         "server": "Stormreaver",
-        "reports": 40,
-        "pulls": 820
+        "reports": 41,
+        "pulls": 824
       },
       {
         "name": "Lynmd",
         "server": "Stormreaver",
-        "reports": 41,
-        "pulls": 816
+        "reports": 42,
+        "pulls": 820
       },
       {
         "name": "Fisor",
         "server": "Stormreaver",
-        "reports": 40,
-        "pulls": 809
+        "reports": 41,
+        "pulls": 814
       },
       {
         "name": "Kreemoncow",
@@ -3778,34 +3796,34 @@
         "pulls": 789
       },
       {
+        "name": "Lappe",
+        "server": "Stormreaver",
+        "reports": 40,
+        "pulls": 789
+      },
+      {
         "name": "Tanku",
         "server": "Stormreaver",
         "reports": 36,
         "pulls": 787
       },
       {
-        "name": "Lappe",
-        "server": "Stormreaver",
-        "reports": 39,
-        "pulls": 785
-      },
-      {
         "name": "Leevilh",
         "server": "Stormreaver",
-        "reports": 39,
-        "pulls": 781
+        "reports": 40,
+        "pulls": 786
+      },
+      {
+        "name": "Laku",
+        "server": "Stormreaver",
+        "reports": 37,
+        "pulls": 783
       },
       {
         "name": "Nickledon",
         "server": "Stormreaver",
         "reports": 37,
         "pulls": 780
-      },
-      {
-        "name": "Laku",
-        "server": "Stormreaver",
-        "reports": 36,
-        "pulls": 778
       },
       {
         "name": "Luumu",
@@ -3822,8 +3840,8 @@
       {
         "name": "Decoil",
         "server": "Stormreaver",
-        "reports": 34,
-        "pulls": 723
+        "reports": 35,
+        "pulls": 727
       },
       {
         "name": "Käris",
@@ -3840,14 +3858,14 @@
       {
         "name": "Valsha",
         "server": "Stormreaver",
-        "reports": 33,
-        "pulls": 445
+        "reports": 34,
+        "pulls": 447
       },
       {
         "name": "Deawina",
         "server": "Stormreaver",
-        "reports": 32,
-        "pulls": 392
+        "reports": 33,
+        "pulls": 395
       },
       {
         "name": "Parsetumor",
@@ -3882,8 +3900,8 @@
       {
         "name": "Weak",
         "server": "Stormreaver",
-        "reports": 18,
-        "pulls": 116
+        "reports": 19,
+        "pulls": 121
       },
       {
         "name": "Dcoilx",
@@ -3894,14 +3912,14 @@
       {
         "name": "Nickledone",
         "server": "Stormreaver",
-        "reports": 10,
-        "pulls": 93
+        "reports": 11,
+        "pulls": 97
       },
       {
         "name": "Glommage",
         "server": "Stormreaver",
-        "reports": 18,
-        "pulls": 81
+        "reports": 19,
+        "pulls": 85
       },
       {
         "name": "Leevilr",
@@ -3910,22 +3928,22 @@
         "pulls": 72
       },
       {
-        "name": "Merkkipeli",
-        "server": "Stormreaver",
-        "reports": 16,
-        "pulls": 69
-      },
-      {
         "name": "Kreemd",
         "server": "Draenor",
-        "reports": 15,
-        "pulls": 68
+        "reports": 16,
+        "pulls": 72
       },
       {
         "name": "Goldship",
         "server": "Stormreaver",
-        "reports": 12,
-        "pulls": 66
+        "reports": 13,
+        "pulls": 71
+      },
+      {
+        "name": "Merkkipeli",
+        "server": "Stormreaver",
+        "reports": 16,
+        "pulls": 69
       },
       {
         "name": "Leevilp",
@@ -3934,16 +3952,28 @@
         "pulls": 63
       },
       {
+        "name": "Yallahabibi",
+        "server": "Stormreaver",
+        "reports": 10,
+        "pulls": 61
+      },
+      {
+        "name": "Gregertumor",
+        "server": "Stormreaver",
+        "reports": 12,
+        "pulls": 60
+      },
+      {
         "name": "Yasuo",
         "server": "Arathor",
         "reports": 3,
         "pulls": 59
       },
       {
-        "name": "Yallahabibi",
+        "name": "Dewoil",
         "server": "Stormreaver",
-        "reports": 9,
-        "pulls": 57
+        "reports": 11,
+        "pulls": 58
       },
       {
         "name": "Lakubu",
@@ -3952,15 +3982,15 @@
         "pulls": 56
       },
       {
-        "name": "Gregertumor",
+        "name": "Tánku",
         "server": "Stormreaver",
-        "reports": 11,
-        "pulls": 55
+        "reports": 9,
+        "pulls": 54
       },
       {
-        "name": "Dewoil",
+        "name": "Kärisxd",
         "server": "Stormreaver",
-        "reports": 10,
+        "reports": 12,
         "pulls": 53
       },
       {
@@ -3976,16 +4006,22 @@
         "pulls": 53
       },
       {
-        "name": "Tánku",
+        "name": "Timeweaver",
         "server": "Stormreaver",
-        "reports": 8,
-        "pulls": 50
+        "reports": 15,
+        "pulls": 48
       },
       {
-        "name": "Kärisxd",
+        "name": "Natureman",
+        "server": "Stormreaver",
+        "reports": 13,
+        "pulls": 47
+      },
+      {
+        "name": "Lavosheppe",
         "server": "Stormreaver",
         "reports": 11,
-        "pulls": 49
+        "pulls": 46
       },
       {
         "name": "Valheim",
@@ -3994,22 +4030,28 @@
         "pulls": 46
       },
       {
-        "name": "Natureman",
-        "server": "Stormreaver",
-        "reports": 12,
-        "pulls": 43
-      },
-      {
-        "name": "Timeweaver",
+        "name": "Rajtsunga",
         "server": "Stormreaver",
         "reports": 14,
         "pulls": 43
       },
       {
-        "name": "Lavosheppe",
+        "name": "Sigmaballs",
+        "server": "Stormreaver",
+        "reports": 8,
+        "pulls": 43
+      },
+      {
+        "name": "Ln",
         "server": "Stormreaver",
         "reports": 10,
-        "pulls": 41
+        "pulls": 43
+      },
+      {
+        "name": "Honeyblovely",
+        "server": "Stormreaver",
+        "reports": 10,
+        "pulls": 42
       }
     ]
   },
@@ -4026,8 +4068,8 @@
       {
         "name": "Röidy",
         "server": "Kazzak",
-        "reports": 36,
-        "pulls": 849
+        "reports": 38,
+        "pulls": 861
       },
       {
         "name": "Jampton",
@@ -4354,6 +4396,12 @@
     "server": "Tarren-Mill",
     "raiders": [
       {
+        "name": "Emitora",
+        "server": "Ravencrest",
+        "reports": 38,
+        "pulls": 975
+      },
+      {
         "name": "Desra",
         "server": "Outland",
         "reports": 33,
@@ -4382,12 +4430,6 @@
         "server": "Draenor",
         "reports": 32,
         "pulls": 895
-      },
-      {
-        "name": "Emitora",
-        "server": "Ravencrest",
-        "reports": 34,
-        "pulls": 883
       },
       {
         "name": "Mallumeh",
@@ -4668,50 +4710,62 @@
       {
         "name": "Karstinen",
         "server": "ArgentDawn",
-        "reports": 26,
-        "pulls": 493
+        "reports": 27,
+        "pulls": 512
       },
       {
         "name": "Lemonte",
         "server": "Stormreaver",
-        "reports": 26,
-        "pulls": 493
+        "reports": 27,
+        "pulls": 512
       },
       {
         "name": "Humzut",
         "server": "Ravencrest",
-        "reports": 26,
-        "pulls": 493
+        "reports": 27,
+        "pulls": 512
       },
       {
         "name": "Taicuri",
         "server": "Ravencrest",
-        "reports": 26,
-        "pulls": 493
+        "reports": 27,
+        "pulls": 512
       },
       {
         "name": "Kililokki",
         "server": "Draenor",
-        "reports": 26,
-        "pulls": 493
+        "reports": 27,
+        "pulls": 512
       },
       {
         "name": "Liliath",
         "server": "Ravencrest",
-        "reports": 26,
-        "pulls": 493
+        "reports": 27,
+        "pulls": 512
       },
       {
         "name": "Exodk",
         "server": "Karazhan",
-        "reports": 26,
-        "pulls": 493
+        "reports": 27,
+        "pulls": 512
       },
       {
         "name": "Healsmaxxing",
         "server": "Kazzak",
+        "reports": 27,
+        "pulls": 509
+      },
+      {
+        "name": "Kouhiadk",
+        "server": "TwistingNether",
+        "reports": 25,
+        "pulls": 498
+      },
+      {
+        "name": "Nakupelle",
+        "server": "Silvermoon",
         "reports": 26,
-        "pulls": 490
+        "pulls": 492
       },
       {
         "name": "Regerts",
@@ -4732,46 +4786,34 @@
         "pulls": 480
       },
       {
-        "name": "Kouhiadk",
-        "server": "TwistingNether",
-        "reports": 24,
-        "pulls": 479
-      },
-      {
-        "name": "Nakupelle",
-        "server": "Silvermoon",
-        "reports": 25,
-        "pulls": 473
-      },
-      {
         "name": "Deathfroog",
         "server": "Magtheridon",
-        "reports": 22,
-        "pulls": 451
+        "reports": 23,
+        "pulls": 470
       },
       {
         "name": "Technoboss",
         "server": "Stormreaver",
-        "reports": 22,
-        "pulls": 428
+        "reports": 23,
+        "pulls": 447
       },
       {
         "name": "Turbomuumio",
         "server": "Silvermoon",
-        "reports": 23,
-        "pulls": 426
+        "reports": 24,
+        "pulls": 445
       },
       {
         "name": "Lumipallero",
         "server": "TwistingNether",
-        "reports": 19,
-        "pulls": 422
+        "reports": 20,
+        "pulls": 441
       },
       {
         "name": "Ashhidin",
         "server": "Stormreaver",
-        "reports": 22,
-        "pulls": 418
+        "reports": 23,
+        "pulls": 437
       },
       {
         "name": "Loststeps",
@@ -4794,8 +4836,8 @@
       {
         "name": "Hudewl",
         "server": "Silvermoon",
-        "reports": 17,
-        "pulls": 169
+        "reports": 18,
+        "pulls": 188
       },
       {
         "name": "Lantapallero",
